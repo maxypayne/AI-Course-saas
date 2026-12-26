@@ -1,8 +1,5 @@
 fastapi
-openai>=2.48.0
 uvicorn
+openai
 python-dotenv
 python-multipart
-boto3
-pypdf
-mangum

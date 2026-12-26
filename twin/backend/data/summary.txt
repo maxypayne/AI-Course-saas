@@ -1,5 +1,0 @@
-I am a web developer with 5 years of experience in building web applications. My expertise includes React, Python API development, and deploying applications on AWS.
-
-Currently, I'm focused on building AI-powered applications and exploring conversational assistants.
-
-My background includes developing responsive websites, integrating third-party APIs, and helping small businesses launch digital products.
