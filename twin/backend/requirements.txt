@@ -1,0 +1,8 @@
+fastapi
+openai>=2.48.0
+uvicorn
+python-dotenv
+python-multipart
+boto3
+pypdf
+mangum

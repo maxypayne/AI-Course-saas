@@ -1,0 +1,23 @@
+{
+  "name": "test-docker-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exemple Express avec deux routes",
+  "scripts": {
+    "build": "esbuild server.js --bundle --platform=node --packages=external --outdir=dist && cp -R pages dist/pages",
+    "start": "node server.js",
+    "start:prod": "node dist/server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

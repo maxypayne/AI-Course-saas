@@ -1,0 +1,76 @@
+# Dependencies (at every directory level)
+node_modules/
+.pnp
+.pnp.*
+.npm/
+.pnpm-store/
+**/.yarn/cache/
+**/.yarn/unplugged/
+**/.yarn/install-state.gz
+
+# Build outputs and caches
+.next/
+.nuxt/
+.output/
+.angular/
+.turbo/
+.cache/
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.vercel/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.egg-info/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+
+# Terraform generated files and local overrides
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Deployment packages
+lambda-package/
+lambda-deployment.zip
+
+# Logs, editor settings and OS files
+*.log
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary workspace files
+/tmp/

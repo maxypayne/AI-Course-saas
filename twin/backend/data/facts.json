@@ -1,0 +1,21 @@
+{
+  "full_name": "Alex Martin",
+  "name": "Alex",
+  "current_role": "Web Developer",
+  "location": "Lyon, France",
+  "email": "alex.martin@example.com",
+  "linkedin": "https://www.linkedin.com/in/alex-martin-demo",
+  "specialties": [
+    "Frontend development with React",
+    "API development with Python",
+    "Application deployment on AWS"
+  ],
+  "years_experience": 5,
+  "education": [
+    {
+      "degree": "Master's Degree in Computer Science",
+      "institution": "Example University",
+      "year": "2021"
+    }
+  ]
+}

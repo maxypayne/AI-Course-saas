@@ -1,0 +1,15 @@
+<main>
+  <span class="badge">ANGULAR · APPLICATION DE TEST</span>
+  <h1>Bonjour Angular !</h1>
+  <p>Cette application fonctionne dans ton navigateur, sans SSR.</p>
+  <section aria-label="Compteur de test">
+    <p>Clique pour tester l’interactivité :</p>
+    <output aria-live="polite">{{ count() }}</output>
+    <div class="actions">
+      <button type="button" (click)="increment()">Ajouter 1</button>
+      <button type="button" class="secondary" (click)="count.set(0)">Réinitialiser</button>
+    </div>
+  </section>
+  <p class="hint">Développement : npm start · Production : build Angular + Nginx</p>
+    <p>This is the second paragraph</p>
+</main>
