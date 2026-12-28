@@ -1,0 +1,5 @@
+aws_region    = "eu-west-3"
+project_name  = "twin-nodejs"
+environment   = "dev"
+bucket_suffix = "mon-suffixe"
+# Ne jamais écrire la clé OpenAI ou les identifiants AWS dans ce fichier.

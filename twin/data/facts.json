@@ -1,0 +1,21 @@
+{
+  "full_name": "Dr Camille Moreau",
+  "name": "Camille",
+  "current_role": "Médecin généraliste",
+  "location": "Lyon, France",
+  "email": "camille.moreau@example.com",
+  "linkedin": "linkedin.com/in/camille-moreau-exemple",
+  "specialties": [
+    "Médecine générale",
+    "Prévention et dépistage",
+    "Suivi des maladies chroniques"
+  ],
+  "years_experience": 10,
+  "education": [
+    {
+      "degree": "Diplôme d’État de docteur en médecine",
+      "institution": "Université Claude Bernard Lyon 1",
+      "year": "2016"
+    }
+  ]
+}

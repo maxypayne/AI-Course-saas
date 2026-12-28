@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.build/
+.memory/
+.env
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfplan
+terraform/terraform.tfvars
+terraform/lambda.zip
