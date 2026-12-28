@@ -15,6 +15,17 @@ export const errorHandler: ErrorRequestHandler = (error, _req, res, _next) => {
     return;
   }
   // Ne pas journaliser le corps, l'historique, les secrets ou la réponse du SDK.
-  console.error(JSON.stringify({ event: 'request_failed', name: error?.name ?? 'Error' }));
+  const safeCodes = new Set([
+    'ENOENT', 'EACCES', 'EPERM', 'ENOSPC', 'EISDIR',
+    'ECONNREFUSED', 'ECONNRESET', 'ETIMEDOUT', 'ENOTFOUND',
+    'invalid_api_key', 'insufficient_quota', 'rate_limit_exceeded',
+    'model_not_found', 'context_length_exceeded',
+  ]);
+  console.error(JSON.stringify({
+    event: 'request_failed',
+    name: error?.name ?? 'Error',
+    status: typeof error?.status === 'number' ? error.status : undefined,
+    code: safeCodes.has(error?.code) ? error.code : undefined,
+  }));
   res.status(500).json({ detail: 'Erreur interne du serveur.' });
 };
